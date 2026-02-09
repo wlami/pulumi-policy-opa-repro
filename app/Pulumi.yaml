@@ -1,0 +1,3 @@
+name: iam-owner-tag-repro
+runtime: python
+description: Minimal repro - IAM role must have owner tag
